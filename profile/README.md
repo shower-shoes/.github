@@ -1,5 +1,13 @@
 # Shower Shoes 少兒書
 
+<img src="https://shower-shoes.github.io/organization.png" width="72" height="72" alt="Shower Shoes logo">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://shower-shoes.github.io/images/shower-shoes-white-transparent.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://shower-shoes.github.io/images/shower-shoes-black-transparent.png">
+  <img src="https://shower-shoes.github.io/images/shower-shoes-black-on-white.png" width="520" height="316" alt="Hand-drawn translation from Chinese to English. 少兒書, pronounced Shào'ér shū, translates to Children's Books.">
+</picture>
+
 Our shelf of books for beginners.
 
 # Repositories
