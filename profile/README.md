@@ -17,4 +17,4 @@ Our shelf of books for beginners.
 - [heisig](https://github.com/shower-shoes/heisig) — Flashcards for Heisig’s Chinese characters and Japanese kanji.
 - [the-alphabet](https://github.com/shower-shoes/the-alphabet) — Don’t Finish the Pyramids, an illustrated history of the alphabet from Egyptian signs to Cyrillic.
 - [the-big-ld-dict](https://github.com/shower-shoes/the-big-ld-dict) — A typeset dictionary built from Sudocode’s entries, alongside seven linked reading editions.
-- [shower-shoes.github.io](https://github.com/shower-shoes/shower-shoes.github.io) — Source for the [organization website](https://shower-shoes.github.io/).
+- [new-human-school.org](https://new-human-school.org/) · [Website source](https://github.com/thedynamiclinker/new-human-school.org) · [GitHub Pages repository](https://github.com/shower-shoes/shower-shoes.github.io)
